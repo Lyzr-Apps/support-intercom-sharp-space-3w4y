@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "customer_support_agent": {
+      "agent_id": "699839514855ba34a5a0eb3b",
+      "name": "Customer Support Agent",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "6998393f3dc9e9e528256647",
+      "rag_name": "customersupportkbjsnh"
+    }
+  }
+}

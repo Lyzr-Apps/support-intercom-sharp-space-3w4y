@@ -1,0 +1,15 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "699839514855ba34a5a0eb3b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "6998393f3dc9e9e528256647",
+  "schema": {
+    "response": "string - The support agent's response to the customer query",
+    "confidence": "string enum [high, medium, low] - How confident the agent is",
+    "needs_escalation": "boolean - Whether this query should be escalated",
+    "category": "string - The category of the customer query"
+  }
+}

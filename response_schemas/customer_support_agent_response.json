@@ -1,0 +1,20 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "699839514855ba34a5a0eb3b",
+  "description": "Conversational support agent that answers customer queries by searching the company knowledge base. Maintains multi-turn context with memory. Provides helpful, concise, on-brand responses and gracefully escalates when unable to resolve.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "confidence": "string",
+    "needs_escalation": "boolean",
+    "category": "string"
+  },
+  "example_response": {
+    "response": "The support agent's response to the customer query",
+    "confidence": "How confident the agent is in its response based on KB content",
+    "needs_escalation": false,
+    "category": "The category of the customer query (e.g., billing, technical, general)"
+  }
+}
